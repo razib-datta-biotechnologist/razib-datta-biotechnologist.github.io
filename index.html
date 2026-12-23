@@ -1,1 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic portfolio of Razib Datta, biotechnology researcher working in molecular biology and recombinant vaccine development.">
+  <title>Razib Datta | Academic & Research Portfolio</title>
+  <style>
+    :root {
+      --navy: #102b4e;
+      --navy-2: #183d68;
+      --blue: #2f6690;
+      --ink: #233044;
+      --muted: #607086;
+      --line: #e2e8f0;
+      --paper: #ffffff;
+      --soft: #f4f7fb;
+      --accent: #dbeafe;
+      --shadow: 0 16px 40px rgba(16, 43, 78, .08);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.7;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { color: var(--navy); }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap {
+      max-width: 1120px; margin: auto; padding: 0 26px;
+      min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .brand { color: var(--navy); font-weight: 800; letter-spacing: -.03em; font-size: 1.05rem; white-space: nowrap; }
+    .nav-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 19px; }
+    .nav-links a { color: #4c5c70; font-size: .88rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--blue); }
+    .container { width: min(100% - 52px, 1068px); margin: auto; }
+    .hero {
+      background: radial-gradient(circle at 82% 18%, #e8f1fb 0, transparent 31%), linear-gradient(135deg, #f7faff 0%, #fff 62%);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-inner { padding: 92px 0 84px; display: grid; grid-template-columns: 1.5fr .8fr; align-items: center; gap: 56px; }
+    .eyebrow { color: var(--blue); text-transform: uppercase; font-size: .75rem; font-weight: 800; letter-spacing: .16em; }
+    h1 { color: var(--navy); font-size: clamp(2.5rem, 6vw, 4.35rem); line-height: 1.08; letter-spacing: -.055em; margin: 13px 0 18px; }
+    .lead { color: #52647a; font-size: 1.13rem; max-width: 690px; margin: 0 0 24px; }
+    .interests { display: flex; flex-wrap: wrap; gap: 9px; margin: 24px 0 30px; }
+    .tag { border: 1px solid #d9e5f2; background: rgba(255,255,255,.8); color: #355775; border-radius: 999px; padding: 6px 12px; font-size: .82rem; font-weight: 650; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border-radius: 10px; font-weight: 700; font-size: .92rem; border: 1px solid var(--navy); transition: .2s ease; }
+    .button.primary { background: var(--navy); color: #fff; }
+    .button.primary:hover { background: var(--navy-2); transform: translateY(-1px); }
+    .button.secondary { color: var(--navy); background: #fff; }
+    .button.secondary:hover { background: var(--soft); }
+    .profile-card { background: #fff; padding: 28px; border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); }
+    .profile-placeholder { width: 116px; height: 116px; border-radius: 50%; margin: 0 auto 18px; display: grid; place-items: center; background: linear-gradient(145deg, #dce9f7, #f2f6fb); color: var(--navy); font-size: 2rem; font-weight: 800; border: 5px solid #fff; box-shadow: 0 0 0 1px var(--line); }
+    .profile-card h2 { color: var(--navy); font-size: 1.1rem; text-align: center; margin: 0 0 4px; }
+    .profile-card p { color: var(--muted); font-size: .9rem; text-align: center; margin: 0; }
+    .profile-meta { border-top: 1px solid var(--line); margin-top: 21px; padding-top: 17px; color: var(--muted); font-size: .86rem; }
+    .profile-meta div { margin: 6px 0; }
+    section { padding: 76px 0; }
+    section.alt { background: var(--soft); }
+    .section-heading { margin-bottom: 28px; }
+    .section-heading .eyebrow { margin-bottom: 7px; }
+    h2.section-title { color: var(--navy); font-size: clamp(1.8rem, 4vw, 2.4rem); letter-spacing: -.035em; line-height: 1.2; margin: 0 0 9px; }
+    .section-intro { color: var(--muted); max-width: 760px; margin: 0; }
+    .about-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 30px; }
+    .panel, .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 25px; }
+    .panel p:first-child { margin-top: 0; }
+    .panel p:last-child { margin-bottom: 0; }
+    .quick-facts { display: grid; gap: 13px; }
+    .fact { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+    .fact:last-child { border: 0; padding-bottom: 0; }
+    .fact strong { display: block; color: var(--navy); font-size: .9rem; }
+    .fact span { color: var(--muted); font-size: .88rem; }
+    .timeline { display: grid; gap: 17px; }
+    .experience { position: relative; padding: 24px 26px 23px 30px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+    .experience:before { content: ""; position: absolute; left: 0; top: 24px; bottom: 24px; width: 4px; background: #6b93ba; border-radius: 0 5px 5px 0; }
+    .experience h3, .card h3 { color: var(--navy); margin: 0 0 5px; font-size: 1.08rem; }
+    .experience .meta { color: var(--blue); font-weight: 700; font-size: .88rem; margin-bottom: 10px; }
+    .experience p { margin: 0; color: #586a80; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+    .card p { color: var(--muted); margin: 7px 0 0; }
+    .card .label { color: var(--blue); font-size: .76rem; text-transform: uppercase; font-weight: 800; letter-spacing: .1em; }
+    .publication-note { background: #fff; border: 1px dashed #b7c9dc; border-radius: var(--radius); padding: 25px; color: var(--muted); }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill { background: #fff; color: #38536f; border: 1px solid var(--line); border-radius: 9px; padding: 9px 13px; font-size: .89rem; font-weight: 600; }
+    .contact-box { background: var(--navy); color: #fff; border-radius: 22px; padding: 34px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .contact-box h2 { color: #fff; margin: 0 0 7px; font-size: 1.7rem; }
+    .contact-box p { margin: 0; color: #d2deeb; }
+    .contact-box .button { background: #fff; color: var(--navy); border-color: #fff; white-space: nowrap; }
+    footer { padding: 25px 0; border-top: 1px solid var(--line); color: #718096; font-size: .83rem; }
+    footer .container { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    @media (max-width: 780px) {
+      .nav-wrap { padding: 14px 20px; align-items: flex-start; flex-direction: column; gap: 8px; }
+      .nav-links { justify-content: flex-start; gap: 7px 14px; }
+      .container { width: min(100% - 40px, 1068px); }
+      .hero-inner { grid-template-columns: 1fr; padding: 66px 0; gap: 34px; }
+      .profile-card { max-width: 420px; }
+      .about-grid, .grid-2 { grid-template-columns: 1fr; }
+      section { padding: 58px 0; }
+      .contact-box { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav-wrap">
+      <a class="brand" href="#home">Razib Datta</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#conferences">Conferences</a>
+        <a href="#skills">Skills</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div>
+          <div class="eyebrow">Academic &amp; Research Portfolio</div>
+          <h1>Razib Datta</h1>
+          <p class="lead">Biotechnology researcher interested in molecular and cellular biology, recombinant vaccine development, and understanding biological processes through experimental research.</p>
+          <div class="interests">
+            <span class="tag">Molecular Biology</span>
+            <span class="tag">Recombinant Vaccines</span>
+            <span class="tag">Protein Biochemistry</span>
+            <span class="tag">Cell Biology</span>
+          </div>
+          <div class="actions">
+            <a class="button primary" href="#research">Explore my research</a>
+            <a class="button secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <aside class="profile-card" aria-label="Profile summary">
+          <div class="profile-placeholder" aria-hidden="true">RD</div>
+          <h2>Researcher in Biotechnology</h2>
+          <p>Bangladesh</p>
+          <div class="profile-meta">
+            <div><strong>Current affiliation:</strong> Bangladesh Agricultural University</div>
+            <div><strong>Research focus:</strong> Recombinant vaccine development</div>
+            <div><strong>Previous research experience:</strong> Kanazawa University, Japan</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Profile</div>
+          <h2 class="section-title">About me</h2>
+          <p class="section-intro">A brief introduction to my academic background and research interests.</p>
+        </div>
+        <div class="about-grid">
+          <div class="panel">
+            <p>I have academic training in Biotechnology and Genetic Engineering, with research experience spanning molecular and cellular biology, biomaterials, and recombinant protein work.</p>
+            <p>My research experience includes investigating epithelial cell behaviour at Kanazawa University in Japan and working on a recombinant vaccine candidate against haemorrhagic septicaemia at Bangladesh Agricultural University.</p>
+            <p>I am interested in research that connects fundamental biological mechanisms with practical applications in health and biotechnology.</p>
+          </div>
+          <div class="panel quick-facts">
+            <div class="fact"><strong>Academic background</strong><span>BSc and MSc in Biotechnology and Genetic Engineering</span></div>
+            <div class="fact"><strong>University</strong><span>Jahangirnagar University, Bangladesh</span></div>
+            <div class="fact"><strong>Research experience</strong><span>Bangladesh and Japan</span></div>
+            <div class="fact"><strong>Current role</strong><span>Research Assistant, Bangladesh Agricultural University</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="research">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Research background</div>
+          <h2 class="section-title">Research experience</h2>
+          <p class="section-intro">Selected research roles and projects. Individual project details can be expanded as the portfolio develops.</p>
+        </div>
+        <div class="timeline">
+          <article class="experience">
+            <h3>Research Assistant | Bangladesh Agricultural University</h3>
+            <div class="meta">Department of Microbiology &amp; Hygiene · May 2026–Present · Bangladesh</div>
+            <p>Working on a recombinant vaccine candidate against haemorrhagic septicaemia, a serious disease of cattle and buffaloes caused by <em>Pasteurella multocida</em>. The project focuses on the bacterial outer membrane protein H (OmpH), including recombinant protein expression and purification.</p>
+          </article>
+          <article class="experience">
+            <h3>Research Assistant | Kanazawa University</h3>
+            <div class="meta">Nano Life Science Institute (NanoLSI), Okuda Lab · October 2020–November 2024 · Japan</div>
+            <p>Studied epithelial cell behaviour using MDCK cell models, with an emphasis on RasV12-associated cell transformation and apical extrusion. Research activities included cell culture, immunostaining, fluorescence and live-cell imaging, and image analysis.</p>
+          </article>
+          <article class="experience">
+            <h3>MSc Research | Jahangirnagar University</h3>
+            <div class="meta">Biotechnology and Genetic Engineering · Bangladesh</div>
+            <p>Conducted research involving plant-derived extracts, phytochemical screening, antioxidant assays, antibacterial testing, and the preparation and characterization of plant-mediated silver nanoparticles.</p>
+          </article>
+        </div>
+        <div class="grid-2" style="margin-top:18px">
+          <article class="card">
+            <div class="label">Current project</div>
+            <h3>Recombinant OmpH vaccine candidate</h3>
+            <p>Recombinant expression and purification of OmpH from a local Bangladeshi <em>P. multocida</em> isolate for research towards a vaccine candidate against haemorrhagic septicaemia.</p>
+          </article>
+          <article class="card">
+            <div class="label">Previous project</div>
+            <h3>Plant-based silver nanoparticles</h3>
+            <p>Green synthesis and characterization of silver nanoparticles using medicinal plant extracts, with investigation of their antibacterial properties.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Scholarly work</div>
+          <h2 class="section-title">Publications</h2>
+          <p class="section-intro">Peer-reviewed articles and other scholarly outputs.</p>
+        </div>
+        <div class="publication-note">The publication list is being compiled. Full citations, author positions, journal details, publication years, and DOI links will be added here after verification.</div>
+      </div>
+    </section>
+
+    <section class="alt" id="conferences">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Academic engagement</div>
+          <h2 class="section-title">Conferences &amp; presentations</h2>
+          <p class="section-intro">Conference participation, poster presentations, and scientific meetings.</p>
+        </div>
+        <article class="card">
+          <div class="label">Poster presentation</div>
+          <h3>Development of a Recombinant Outer Membrane Protein H (rOmpH)-Based Vaccine Candidate Against Haemorrhagic Septicaemia</h3>
+          <p>32nd Annual Conference of the Bangladesh Society for Veterinary Education and Research (BSVER). Conference date and presentation details can be added here.</p>
+        </article>
+        <p style="color:var(--muted);margin-top:17px">Additional conference participation and presentations will be listed here.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Technical background</div>
+          <h2 class="section-title">Research skills</h2>
+          <p class="section-intro">Selected methods and tools from my research experience.</p>
+        </div>
+        <div class="skills">
+          <span class="skill">Bacterial culture</span>
+          <span class="skill">Molecular cloning</span>
+          <span class="skill">PCR</span>
+          <span class="skill">Recombinant protein expression</span>
+          <span class="skill">SDS-PAGE</span>
+          <span class="skill">Ni-NTA affinity purification</span>
+          <span class="skill">Mammalian cell culture</span>
+          <span class="skill">Immunostaining</span>
+          <span class="skill">Fluorescence microscopy</span>
+          <span class="skill">Live-cell imaging</span>
+          <span class="skill">ImageJ/Fiji</span>
+          <span class="skill">Antioxidant assays</span>
+          <span class="skill">Antibacterial assays</span>
+          <span class="skill">Nanoparticle characterization</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="cv">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Curriculum vitae</div>
+          <h2 class="section-title">Academic CV</h2>
+          <p class="section-intro">A PDF version of my academic CV will be available here.</p>
+        </div>
+        <div class="panel">
+          <p style="margin-top:0">The CV download button will become active after the file <strong>CV.pdf</strong> is uploaded to the main folder of this GitHub repository.</p>
+          <a class="button secondary" href="CV.pdf">Download academic CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2>Get in touch</h2>
+            <p>For research discussions, academic collaboration, or professional enquiries, please contact me by email.</p>
+          </div>
+          <!-- Replace the email address below with your preferred professional email. -->
+          <a class="button" href="mailto:YOUR-PROFESSIONAL-EMAIL@example.com">Email me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© <span id="year">2026</span> Razib Datta. Academic portfolio.</span>
+      <span>Built with GitHub Pages</span>
+    </div>
+  </footer>
+</body>
+</html>
