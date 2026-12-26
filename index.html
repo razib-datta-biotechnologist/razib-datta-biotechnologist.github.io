@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Academic portfolio of Razib Datta, biotechnology researcher working in molecular biology and recombinant vaccine development.">
+  <meta name="description" content="Academic portfolio of Razib Datta Shubhra, biotechnology researcher with experience in epithelial cell biology, mechanobiology, recombinant protein expression, and vaccine research.">
   <title>Razib Datta | Academic & Research Portfolio</title>
   <style>
     :root {
@@ -93,6 +93,11 @@
     .card .label { color: var(--blue); font-size: .76rem; text-transform: uppercase; font-weight: 800; letter-spacing: .1em; }
     .publication-note { background: #fff; border: 1px dashed #b7c9dc; border-radius: var(--radius); padding: 25px; color: var(--muted); }
     .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .profile-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .profile-link { display: block; padding: 22px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); transition: .2s ease; }
+    .profile-link:hover { border-color: #9bb5d0; transform: translateY(-2px); box-shadow: var(--shadow); }
+    .profile-link strong { display: block; color: var(--navy); margin-bottom: 5px; }
+    .profile-link span { color: var(--muted); font-size: .88rem; overflow-wrap: anywhere; }
     .skill { background: #fff; color: #38536f; border: 1px solid var(--line); border-radius: 9px; padding: 9px 13px; font-size: .89rem; font-weight: 600; }
     .contact-box { background: var(--navy); color: #fff; border-radius: 22px; padding: 34px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
     .contact-box h2 { color: #fff; margin: 0 0 7px; font-size: 1.7rem; }
@@ -106,7 +111,7 @@
       .container { width: min(100% - 40px, 1068px); }
       .hero-inner { grid-template-columns: 1fr; padding: 66px 0; gap: 34px; }
       .profile-card { max-width: 420px; }
-      .about-grid, .grid-2 { grid-template-columns: 1fr; }
+      .about-grid, .grid-2, .profile-links { grid-template-columns: 1fr; }
       section { padding: 58px 0; }
       .contact-box { align-items: flex-start; flex-direction: column; }
     }
@@ -121,8 +126,12 @@
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#conferences">Conferences</a>
+        <a href="#grants">Grants</a>
+        <a href="#education">Education</a>
+        <a href="#training">Training &amp; Service</a>
         <a href="#skills">Skills</a>
         <a href="#cv">CV</a>
+        <a href="#profiles">Profiles</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -134,12 +143,12 @@
         <div>
           <div class="eyebrow">Academic &amp; Research Portfolio</div>
           <h1>Razib Datta</h1>
-          <p class="lead">Biotechnology researcher interested in molecular and cellular biology, recombinant vaccine development, and understanding biological processes through experimental research.</p>
+          <p class="lead">Biotechnology researcher with international research experience at Kanazawa University, Japan. My background spans epithelial cell biology, mechanobiology, cell–ECM interactions, recombinant protein expression, microbiology, and plant-derived bioactive compounds.</p>
           <div class="interests">
-            <span class="tag">Molecular Biology</span>
+            <span class="tag">Epithelial Cell Biology</span>
+            <span class="tag">Mechanobiology</span>
+            <span class="tag">Cell–ECM Interactions</span>
             <span class="tag">Recombinant Vaccines</span>
-            <span class="tag">Protein Biochemistry</span>
-            <span class="tag">Cell Biology</span>
           </div>
           <div class="actions">
             <a class="button primary" href="#research">Explore my research</a>
@@ -152,7 +161,7 @@
           <p>Bangladesh</p>
           <div class="profile-meta">
             <div><strong>Current affiliation:</strong> Bangladesh Agricultural University</div>
-            <div><strong>Research focus:</strong> Recombinant vaccine development</div>
+            <div><strong>Research focus:</strong> Epithelial mechanics and recombinant vaccine development</div>
             <div><strong>Previous research experience:</strong> Kanazawa University, Japan</div>
           </div>
         </aside>
@@ -168,15 +177,16 @@
         </div>
         <div class="about-grid">
           <div class="panel">
-            <p>I have academic training in Biotechnology and Genetic Engineering, with research experience spanning molecular and cellular biology, biomaterials, and recombinant protein work.</p>
-            <p>My research experience includes investigating epithelial cell behaviour at Kanazawa University in Japan and working on a recombinant vaccine candidate against haemorrhagic septicaemia at Bangladesh Agricultural University.</p>
-            <p>I am interested in research that connects fundamental biological mechanisms with practical applications in health and biotechnology.</p>
+            <p>Biotechnology researcher with an MSc in Biotechnology and Genetic Engineering and international research experience at Kanazawa University (KU), Japan. At the Nano Life Science Institute (NanoLSI), I investigated how cell density, cell–ECM adhesion, and tissue organization influence epithelial cell extrusion and stratification.</p>
+            <p>My research background includes epithelial cell biology, mechanobiology, cell–ECM interactions, and multicellular tissue mechanics. I have hands-on experience in mammalian cell culture, confocal live-cell imaging, immunostaining, and quantitative image analysis.</p>
+            <p>My additional experience includes recombinant protein expression, microbiology, plant-derived bioactive compounds, and silver nanoparticle-based biomedical research. I have contributed to seven peer-reviewed publications and served as principal applicant on multiple competitive research grants.</p>
           </div>
           <div class="panel quick-facts">
-            <div class="fact"><strong>Academic background</strong><span>BSc and MSc in Biotechnology and Genetic Engineering</span></div>
-            <div class="fact"><strong>University</strong><span>Jahangirnagar University, Bangladesh</span></div>
+            <div class="fact"><strong>Education</strong><span>MSc and BSc in Biotechnology and Genetic Engineering, Jahangirnagar University</span></div>
+            <div class="fact"><strong>MSc result</strong><span>CGPA 3.77/4.00 · 5th in batch</span></div>
+            <div class="fact"><strong>BSc result</strong><span>CGPA 3.79/4.00 · 2nd in batch</span></div>
             <div class="fact"><strong>Research experience</strong><span>Bangladesh and Japan</span></div>
-            <div class="fact"><strong>Current role</strong><span>Research Assistant, Bangladesh Agricultural University</span></div>
+            <div class="fact"><strong>Current affiliation</strong><span>Department of Microbiology and Hygiene, Bangladesh Agricultural University</span></div>
           </div>
         </div>
       </div>
@@ -192,33 +202,37 @@
         <div class="timeline">
           <article class="experience">
             <h3>Research Assistant | Bangladesh Agricultural University</h3>
-            <div class="meta">Department of Microbiology &amp; Hygiene · May 2026–Present · Bangladesh</div>
-            <p>Working on a recombinant vaccine candidate against haemorrhagic septicaemia, a serious disease of cattle and buffaloes caused by <em>Pasteurella multocida</em>. The project focuses on the bacterial outer membrane protein H (OmpH), including recombinant protein expression and purification.</p>
+            <div class="meta">Department of Microbiology and Hygiene, Faculty of Veterinary Science · 10 May 2026–Present · Full-time</div>
+            <p><strong>Supervisor:</strong> Dr. Sukumar Saha. Research project: development of a recombinant vaccine against haemorrhagic septicaemia. Activities include recombinant protein expression using the <em>E. coli</em> BL21 expression system, cell lysis and protein extraction, SDS-PAGE monitoring, time-course optimization of protein production, and Ni-NTA column chromatography.</p>
+          </article>
+          <article class="experience">
+            <h3>Research Assistant | Bangladesh Agricultural University</h3>
+            <div class="meta">Department of Pathology, Faculty of Veterinary Science · October 2024–April 2026 · Part-time</div>
+            <p><strong>Supervisor:</strong> Dr. Md. Abu Hadi Noor Ali Khan. Gained practical experience in genomic DNA extraction, PCR, agarose gel electrophoresis, histopathology, Gram and acid-fast staining, poultry postmortem examination, and haemagglutination inhibition (HI) assays.</p>
           </article>
           <article class="experience">
             <h3>Research Assistant | Kanazawa University</h3>
-            <div class="meta">Nano Life Science Institute (NanoLSI), Okuda Lab · October 2020–November 2024 · Japan</div>
-            <p>Studied epithelial cell behaviour using MDCK cell models, with an emphasis on RasV12-associated cell transformation and apical extrusion. Research activities included cell culture, immunostaining, fluorescence and live-cell imaging, and image analysis.</p>
+            <div class="meta">Graduate School of Frontier Science Initiative, Nano Life Science Institute (NanoLSI) · October 2020–September 2024 · Full-time · Japan</div>
+            <p><strong>Supervisor:</strong> Dr. Satoru Okuda. Investigated epithelial cell extrusion, epithelial stratification, and multicellular tissue mechanics. Maintained MDCK-I-mCherry and MDCK-I-mCherry-RasV12-GFP cultures; studied ECM adhesion, ZO-1 localization, cytoskeletal organization, cell-density effects, single-cell and clustered extrusion, and extrusion direction. Used confocal live-cell imaging, Fiji/ImageJ, and ParaView for quantitative and 3D image analysis.</p>
           </article>
           <article class="experience">
-            <h3>MSc Research | Jahangirnagar University</h3>
-            <div class="meta">Biotechnology and Genetic Engineering · Bangladesh</div>
-            <p>Conducted research involving plant-derived extracts, phytochemical screening, antioxidant assays, antibacterial testing, and the preparation and characterization of plant-mediated silver nanoparticles.</p>
+            <h3>Research Assistant | Jahangirnagar University</h3>
+            <div class="meta">Department of Biotechnology and Genetic Engineering, Laboratory of Biomaterials · June 2018–October 2019 · Full-time</div>
+            <p><strong>Supervisor:</strong> Dr. Satya Ranjan Sarker. Worked on plant-derived bioactive compounds, green nanotechnology, and antimicrobial applications of silver nanoparticles. Activities included phytochemical extraction, green synthesis of silver nanoparticles, antimicrobial assays, in vitro blood and in vivo mouse cytotoxicity assessment, UV–Vis spectrophotometry, and FTIR analysis.</p>
           </article>
         </div>
         <div class="grid-2" style="margin-top:18px">
           <article class="card">
             <div class="label">Current project</div>
-            <h3>Recombinant OmpH vaccine candidate</h3>
-            <p>Recombinant expression and purification of OmpH from a local Bangladeshi <em>P. multocida</em> isolate for research towards a vaccine candidate against haemorrhagic septicaemia.</p>
+            <h3>Recombinant vaccine against haemorrhagic septicaemia</h3>
+            <p>Research on recombinant protein production and purification for a vaccine candidate, including expression in <em>E. coli</em> BL21, SDS-PAGE analysis, production time-course optimization, and Ni-NTA purification.</p>
           </article>
           <article class="card">
-            <div class="label">Previous project</div>
-            <h3>Plant-based silver nanoparticles</h3>
-            <p>Green synthesis and characterization of silver nanoparticles using medicinal plant extracts, with investigation of their antibacterial properties.</p>
+            <div class="label">Kanazawa University research</div>
+            <h3>Epithelial extrusion and stratification</h3>
+            <p>Research on how cell density, cell–ECM adhesion, and multicellular tissue organization influence epithelial extrusion and mechanically driven stratification.</p>
           </article>
-        </div>
-      </div>
+        </div>      </div>
     </section>
 
     <section id="publications">
@@ -228,8 +242,50 @@
           <h2 class="section-title">Publications</h2>
           <p class="section-intro">Peer-reviewed articles and other scholarly outputs.</p>
         </div>
-        <div class="publication-note">The publication list is being compiled. Full citations, author positions, journal details, publication years, and DOI links will be added here after verification.</div>
-      </div>
+        <div class="panel" style="margin-bottom:20px">
+          <strong>Seven peer-reviewed publications</strong> are reported in my CV: two first-author articles and five co-authored articles. The citations below follow the publication details in my CV.
+        </div>
+        <h3 style="color:var(--navy)">First-author publications</h3>
+        <div class="timeline">
+          <article class="experience">
+            <h3>Investigation of the antimicrobial activity and in vivo cytotoxicity of <em>Diospyros malabarica</em> fruit extracts</h3>
+            <div class="meta">Shubhra, R.D., Polash, S.A., Hossain, M.M. et al. · 2021 · <em>Natural Science</em>, 13, 331–351</div>
+            <p>DOI: <a href="https://doi.org/10.4236/ns.2021.138026" target="_blank" rel="noopener noreferrer">10.4236/ns.2021.138026</a></p>
+          </article>
+          <article class="experience">
+            <h3>Investigation of the phytoconstituents and antioxidant activity of <em>Diospyros malabarica</em> fruit extracts</h3>
+            <div class="meta">Shubhra, R.D., Polash, S.A., Saha, T. et al. · 2019 · <em>Advances in Bioscience and Biotechnology</em>, 10(12), 431–454</div>
+            <p>DOI: <a href="https://doi.org/10.4236/abb.2019.1012031" target="_blank" rel="noopener noreferrer">10.4236/abb.2019.1012031</a></p>
+          </article>
+        </div>
+        <h3 style="color:var(--navy);margin-top:30px">Co-author publications</h3>
+        <div class="timeline">
+          <article class="experience">
+            <h3>Epithelium stratifies via Nucleation and Growth Induced by Foam-Geometric Instability</h3>
+            <div class="meta">Fukamachi, S., Datta, R. et al. · 2026 · <em>Nature Communications</em>, 17, 11418</div>
+            <p><a href="https://doi.org/10.1038/s41467-026-78964-1" target="_blank" rel="noopener noreferrer">https://doi.org/10.1038/s41467-026-78964-1</a></p>
+          </article>
+          <article class="experience">
+            <h3><em>Diospyros malabarica</em> fruit extract derived silver nanoparticles: A biocompatible antibacterial agent</h3>
+            <div class="meta">Polash, S.A., Hamza, A., Hossain, M.M., Shubhra, R.D. et al. · 2022 · <em>Frontiers in Nanotechnology</em>, 4, 888444</div>
+            <p><a href="https://doi.org/10.3389/fnano.2022.888444" target="_blank" rel="noopener noreferrer">https://doi.org/10.3389/fnano.2022.888444</a></p>
+          </article>
+          <article class="experience">
+            <h3>First Report of <em>Pseudopestalotiopsis theae</em> Causing Aloe vera Leaf Spot Disease in Bangladesh</h3>
+            <div class="meta">Ahmmed, M.S., Sikder, M.M., Sarker, S.R., Shubhra, R.D. et al. · 2022 · <em>American Journal of Plant Sciences</em>, 13(2), 193–204</div>
+            <p><a href="https://doi.org/10.4236/ajps.2022.132012" target="_blank" rel="noopener noreferrer">https://doi.org/10.4236/ajps.2022.132012</a></p>
+          </article>
+          <article class="experience">
+            <h3>Synthesis of biogenic silver nanoparticles using <em>Caesalpinia digyna</em> and investigation of their antimicrobial activity and in vivo biocompatibility</h3>
+            <div class="meta">Niloy, M.S., Hossain, M.M., Takikawa, M., Shubhra, R.D. et al. · 2020 · <em>ACS Applied Bio Materials</em>, 3(11), 7722–7733</div>
+            <p><a href="https://doi.org/10.1021/acsabm.0c00926" target="_blank" rel="noopener noreferrer">https://doi.org/10.1021/acsabm.0c00926</a></p>
+          </article>
+          <article class="experience">
+            <h3>Investigation of the antibacterial activity and in vivo cytotoxicity of biogenic silver nanoparticles as potent therapeutics</h3>
+            <div class="meta">Hossain, M.D., Polash, S.A., Takikawa, M., Shubhra, R.D. et al. · 2019 · <em>Frontiers in Bioengineering and Biotechnology</em>, 7, 239</div>
+            <p><a href="https://doi.org/10.3389/fbioe.2019.00239" target="_blank" rel="noopener noreferrer">https://doi.org/10.3389/fbioe.2019.00239</a></p>
+          </article>
+        </div>      </div>
     </section>
 
     <section class="alt" id="conferences">
@@ -239,12 +295,88 @@
           <h2 class="section-title">Conferences &amp; presentations</h2>
           <p class="section-intro">Conference participation, poster presentations, and scientific meetings.</p>
         </div>
-        <article class="card">
-          <div class="label">Poster presentation</div>
-          <h3>Development of a Recombinant Outer Membrane Protein H (rOmpH)-Based Vaccine Candidate Against Haemorrhagic Septicaemia</h3>
-          <p>32nd Annual Conference of the Bangladesh Society for Veterinary Education and Research (BSVER). Conference date and presentation details can be added here.</p>
-        </article>
-        <p style="color:var(--muted);margin-top:17px">Additional conference participation and presentations will be listed here.</p>
+        <div class="timeline">
+          <article class="experience">
+            <h3>Development of a Recombinant Outer Membrane Protein H (rOmpH)-Based Vaccine Candidate Against Haemorrhagic Septicemia</h3>
+            <div class="meta">Poster presentation · 32nd BSVER Conference · Bangladesh Society of Veterinary Education and Research · Bangladesh Agricultural University · 7–9 August 2026</div>
+          </article>
+          <article class="experience">
+            <h3>Multilayering of the epidermis driven by 3D structural instability of multicellular cells: understanding based on crystallization phenomena</h3>
+            <div class="meta">Poster presentation · 36th Bioengineering Conference · Japan Society of Mechanical Engineers · Nagoya, Japan · 11–12 May 2024</div>
+          </article>
+          <article class="experience">
+            <h3>Unravelling the density-dominated mechanism of epithelial stratification</h3>
+            <div class="meta">Oral presentation · TDRP Grant Reporting Session FY 2023 · Nano Life Science Institute · 27 March 2024</div>
+          </article>
+          <article class="experience">
+            <h3>Cell-ECM adhesion facilitates apical extrusion of precancerous epithelial cells</h3>
+            <div class="meta">Poster presentation · Mechanobiology Conference · Mechanobio subgroup of the Biophysical Society, Japan · 13 December 2022</div>
+          </article>
+        </div>
+        <p style="color:var(--muted);margin-top:17px">My CV also records three oral presentations and five poster presentations at scientific seminars and conferences during my Kanazawa University research, and two oral and two poster presentations at national conferences during my Jahangirnagar University research.</p>      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Academic background</div>
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div class="timeline">
+          <article class="experience">
+            <h3>Master of Science (MSc) in Biotechnology and Genetic Engineering</h3>
+            <div class="meta">Jahangirnagar University, Savar, Dhaka, Bangladesh · 2017–2018 · CGPA 3.77/4.00 · Ranked 5th in the batch</div>
+            <p><strong>Thesis:</strong> Determination of the antioxidant, antihemolytic, and antibacterial activity of the fruit parts of <em>Diospyros malabarica</em>.</p>
+          </article>
+          <article class="experience">
+            <h3>Bachelor of Science (BSc) in Biotechnology and Genetic Engineering</h3>
+            <div class="meta">Jahangirnagar University, Savar, Dhaka, Bangladesh · 2011–2017 · CGPA 3.79/4.00 · Ranked 2nd in the batch</div>
+            <p><strong>Review:</strong> Nutrigenomics study for disease prevention and health promotion in Bangladesh.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="grants">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Research funding and recognition</div>
+          <h2 class="section-title">Research grants, scholarships &amp; fellowships</h2>
+        </div>
+        <div class="timeline">
+          <article class="experience">
+            <h3>NanoLSI Grant for Transdisciplinary Research Promotion FY 2024 (G-2404)</h3>
+            <div class="meta">Principal Applicant · JPY 1.6 million</div>
+            <p>Project: Epithelial stratification: a crystallization analog driven by multicellular foam instability.</p>
+          </article>
+          <article class="experience">
+            <h3>NanoLSI Grant for Transdisciplinary Research Promotion FY 2023 (G-2309)</h3>
+            <div class="meta">Principal Applicant · JPY 2 million</div>
+            <p>Project: Unraveling the density-dominated mechanics of oncogene-induced cell extrusion from planar epithelium.</p>
+          </article>
+          <article class="experience">
+            <h3>NanoLSI Grant for Transdisciplinary Research Promotion FY 2022 (G-2209)</h3>
+            <div class="meta">Principal Applicant · JPY 1.3 million</div>
+            <p>Project: Unveiling 3D mechanics of oncogene-transformed cell extrusion from planar epithelium.</p>
+          </article>
+          <article class="experience">
+            <h3>National Research and Development Agency Science and Technology Promotion Organization Grant FY 2021–23</h3>
+            <div class="meta">Principal Applicant · JPY 1.2 million for three years</div>
+            <p>Project: Understanding the mechanism of cell detachment from planar epithelium.</p>
+          </article>
+          <article class="experience">
+            <h3>National Science and Technology (NST) Fellowship, Bangladesh (2017–2018)</h3>
+            <div class="meta">Principal Applicant · BDT 50,000 for one year</div>
+            <p>Project: Investigation of the bioactivity and cytotoxicity of <em>D. malabarica</em> fruit extracts.</p>
+          </article>
+        </div>
+        <h3 style="color:var(--navy);margin-top:28px">Scholarships &amp; fellowships</h3>
+        <ul>
+          <li>Top Researcher Development Fellowship for Transdisciplinary Sciences (2021–2023), awarded by the Government of Japan.</li>
+          <li>Kanazawa University Privately Financed International Student Scholarship (2020–2021).</li>
+          <li>National Science and Technology (NST) Fellowship (2017–2018), Ministry of Science and Technology, Government of Bangladesh.</li>
+          <li>Jahangirnagar University Subsidy Scholarship (2013–2014).</li>
+        </ul>
       </div>
     </section>
 
@@ -256,20 +388,18 @@
           <p class="section-intro">Selected methods and tools from my research experience.</p>
         </div>
         <div class="skills">
-          <span class="skill">Bacterial culture</span>
-          <span class="skill">Molecular cloning</span>
-          <span class="skill">PCR</span>
-          <span class="skill">Recombinant protein expression</span>
-          <span class="skill">SDS-PAGE</span>
-          <span class="skill">Ni-NTA affinity purification</span>
-          <span class="skill">Mammalian cell culture</span>
-          <span class="skill">Immunostaining</span>
-          <span class="skill">Fluorescence microscopy</span>
-          <span class="skill">Live-cell imaging</span>
-          <span class="skill">ImageJ/Fiji</span>
-          <span class="skill">Antioxidant assays</span>
-          <span class="skill">Antibacterial assays</span>
-          <span class="skill">Nanoparticle characterization</span>
+          <span class="skill">MDCK cell culture</span><span class="skill">Immunostaining</span>
+          <span class="skill">Lipofection</span><span class="skill">Fluorescence microscopy (Keyence BZ-X810)</span>
+          <span class="skill">Confocal live-cell microscopy (Olympus FV3000)</span><span class="skill">Atomic force microscopy</span>
+          <span class="skill">PCR</span><span class="skill">SDS-PAGE</span><span class="skill">Agarose gel electrophoresis</span>
+          <span class="skill">Plasmid purification</span><span class="skill">DNA extraction</span><span class="skill">Restriction digestion</span>
+          <span class="skill">Competent cell preparation</span><span class="skill">Bacterial transformation</span>
+          <span class="skill">Recombinant protein expression</span><span class="skill">Ni-NTA purification</span>
+          <span class="skill">Bacterial culture</span><span class="skill">Antimicrobial assays</span>
+          <span class="skill">Gram staining</span><span class="skill">Acid-fast staining</span>
+          <span class="skill">Green synthesis of silver nanoparticles</span><span class="skill">UV–Vis spectrophotometry</span>
+          <span class="skill">FTIR</span><span class="skill">GraphPad Prism</span><span class="skill">Fiji/ImageJ</span>
+          <span class="skill">R</span><span class="skill">ParaView</span><span class="skill">Imaris</span><span class="skill">Dristi</span>
         </div>
       </div>
     </section>
@@ -279,11 +409,77 @@
         <div class="section-heading">
           <div class="eyebrow">Curriculum vitae</div>
           <h2 class="section-title">Academic CV</h2>
-          <p class="section-intro">A PDF version of my academic CV will be available here.</p>
+          <p class="section-intro">Download my academic CV for a detailed record of my research experience, publications, grants, presentations, training, and technical skills.</p>
         </div>
         <div class="panel">
-          <p style="margin-top:0">The CV download button will become active after the file <strong>CV.pdf</strong> is uploaded to the main folder of this GitHub repository.</p>
-          <a class="button secondary" href="CV.pdf">Download academic CV (PDF)</a>
+          <p style="margin-top:0">My current academic CV is available as a PDF.</p>
+          <a class="button secondary" href="CV.pdf" target="_blank" rel="noopener noreferrer">View / download academic CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="profiles">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Find me online</div>
+          <h2 class="section-title">Academic &amp; professional profiles</h2>
+          <p class="section-intro">Connect with me and explore my professional background through these profiles.</p>
+        </div>
+        <div class="profile-links">
+          <a class="profile-link" href="https://scholar.google.com/citations?user=vFAuSYEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+            <strong>Google Scholar</strong><span>View my publications and citation profile</span>
+          </a>
+          <a class="profile-link" href="https://orcid.org/0000-0001-9972-1059" target="_blank" rel="noopener noreferrer">
+            <strong>ORCID</strong><span>0000-0001-9972-1059</span>
+          </a>
+          <a class="profile-link" href="mailto:razib.datta.shubhra@gmail.com">
+            <strong>Email</strong><span>razib.datta.shubhra@gmail.com</span>
+          </a>
+          <a class="profile-link" href="https://www.linkedin.com/in/razib-datta-shubhra-4b5586199/" target="_blank" rel="noopener noreferrer">
+            <strong>LinkedIn</strong><span>View my professional profile</span>
+          </a>
+          <a class="profile-link" href="https://github.com/razib-datta-biotechnologist" target="_blank" rel="noopener noreferrer">
+            <strong>GitHub</strong><span>View my GitHub profile and projects</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="training">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Professional development</div>
+          <h2 class="section-title">Selected training &amp; workshops</h2>
+        </div>
+        <div class="grid-2">
+          <article class="card"><h3>Advanced training on live-cell imaging</h3><p>Arranged by NanoLSI and Nikon Solutions.</p></article>
+          <article class="card"><h3>Protein purification workshop</h3><p>Arranged by the University of Leeds and Jahangirnagar University.</p></article>
+          <article class="card"><h3>Advanced molecular techniques and primer design</h3><p>Organized by Invent, NIB, and Jahangirnagar University.</p></article>
+          <article class="card"><h3>Genomics and Bioinformatics Training</h3><p>Organized by NIB, BioTed, and COB.</p></article>
+          <article class="card"><h3>Biosafety and Biosecurity Training</h3><p>Arranged by icddr,b.</p></article>
+        </div>
+        <h3 style="color:var(--navy);margin-top:30px">Academic service &amp; additional experience</h3>
+        <div class="timeline">
+          <article class="experience">
+            <h3>Vice-President, Jahangirnagar University Biotechnology Alumni Association</h3>
+            <div class="meta">2019</div>
+            <p>Organized meetings with the Department Chair concerning laboratory facilities and student life, and engaged alumni to support the Biotechnology Club.</p>
+          </article>
+          <article class="experience">
+            <h3>Young Biotechnologists of Bangladesh</h3>
+            <div class="meta">General member · 2014–Present</div>
+            <p>Led a team presenting a conceptual poster at the Young Biotechnologists Congress 2016.</p>
+          </article>
+          <article class="experience">
+            <h3>Bangladesh Association of Biotechnology Graduates</h3>
+            <div class="meta">General member · 2017–Present</div>
+            <p>Participated in organizing oral and poster sessions and cultural programs at the first BABG Congress (2018), and led a team presenting a conceptual poster on behalf of the Biotechnology Club.</p>
+          </article>
+          <article class="experience">
+            <h3>Part-time English Teacher, Institute of English Language (IEL)</h3>
+            <div class="meta">June 2025–May 2026</div>
+            <p>Provided career guidance on higher studies and IELTS preparation, taught IELTS, and gave feedback to students.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -295,8 +491,7 @@
             <h2>Get in touch</h2>
             <p>For research discussions, academic collaboration, or professional enquiries, please contact me by email.</p>
           </div>
-          <!-- Replace the email address below with your preferred professional email. -->
-          <a class="button" href="mailto:YOUR-PROFESSIONAL-EMAIL@example.com">Email me</a>
+          <a class="button" href="mailto:razib.datta.shubhra@gmail.com">Email me</a>
         </div>
       </div>
     </section>
@@ -304,7 +499,7 @@
 
   <footer>
     <div class="container">
-      <span>© <span id="year">2026</span> Razib Datta. Academic portfolio.</span>
+      <span>© <span id="year">2026</span> Razib Datta Shubhra. Academic portfolio.</span>
       <span>Built with GitHub Pages</span>
     </div>
   </footer>
